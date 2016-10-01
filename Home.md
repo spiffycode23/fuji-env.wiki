@@ -7,6 +7,6 @@ Welcome to the fuji-env wiki!
    - installed 1 TB HDD LVM
 
 ## Host Machines
-- moremont.example.com
+- mormont.example.com
 - charon.example.com
 - docs.example.com (webserver clone of this documentation)
