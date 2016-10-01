@@ -15,5 +15,5 @@ Welcome to the fuji-env wiki!
 | host               | ip                 |    os              | hdd/ram/cores      |
 |--------------------|--------------------|--------------------|--------------------|
 | mormont.example.com | 192.168.122.225 | Ubuntu-16.04 | 32/2/1 |
-| ipa.example.com | 192.168.122.8 | Ubuntu-16.04 | 10/3/2 |
+| ipa.example.com | 192.168.122.8 | CentOS7| 10/3/2 |
 | docs.example.com | 192.168.122.142 | Ubuntu-16.04 | 32/2/1 |
