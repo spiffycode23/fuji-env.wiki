@@ -14,3 +14,4 @@ Welcome to the fuji-env wiki!
 
 | host               | ip                 |    os              | hdd/ram/cores      |
 |--------------------|--------------------|--------------------|--------------------|
+| moremont.example.com | 192.168.122.225 | Ubuntu-16.04 | 32/2/1 |
