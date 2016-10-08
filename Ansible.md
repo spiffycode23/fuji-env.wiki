@@ -1,6 +1,6 @@
 # O god kill me now!
 
-# I installed ansible, configured the hosts (had ipa in place so I used fqhn)
+- I installed ansible, configured the hosts (had ipa in place so I used fqhn)
 
 ```
 [ubuntu16servers]
@@ -10,8 +10,20 @@ postman.example.com
 #mormont.example.com
 ```
 
-# performed [ssh operations](https://github.com/spiffycode23/fuji-env/wiki/ssh-operations) for each host
-#   
+- performed [ssh operations](https://github.com/spiffycode23/fuji-env/wiki/ssh-operations) for each host
+   
+- created a basic playbook to install a package using apt on ubuntu hosts
+
+```
+---
+
+- hosts: ubuntu16servers
+  tasks:
+  - name: Install aptitude
+    apt: name=aptitude state=present
+```
+
+- Ran the playbook
 
 ```
 sudo ansible-playbook apt.yml -u tester -c paramiko
