@@ -16,4 +16,6 @@ ex: ssh-copy-id -i .ssh/id_rsa.pub tester@ipa.example.com
 ```
 
 - Note: The hosts file was populated with ipa.example.com to point to the ip of the remote server prior to executing these commmands.
+
+- The command should execute successfully and prompt you to enter your password on the remote server. Once entered you should be able to ssh into the machine without a password.
  
