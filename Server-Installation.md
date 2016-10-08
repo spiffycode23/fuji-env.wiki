@@ -2,6 +2,7 @@
 
 1. Build VM
 2. Network Config
+   
    a. leave the dynamic address in place and add it ipa - could cause issues later
    b. populate a static ip in the ipa server and configure static on client - untested
 3. Add the ipa server 
