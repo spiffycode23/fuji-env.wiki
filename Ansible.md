@@ -29,3 +29,6 @@ postman.example.com
 sudo ansible-playbook apt.yml -u tester -c paramiko
 ```
 
+```
+sudo ansible-playbook apt.yml --user tester
+```
