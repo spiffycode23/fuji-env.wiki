@@ -21,6 +21,7 @@ postman.example.com
   tasks:
   - name: Install aptitude
     apt: name=aptitude state=present
+    sudo: yes
 ```
 
 - Ran the playbook
