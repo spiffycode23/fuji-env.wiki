@@ -16,7 +16,7 @@ Welcome to the fuji-env wiki!
 |--------------------|--------------------|--------------------|--------------------|
 | mormont.example.com | 192.168.122.225 | Ubuntu-16.04 | 32/2/1 |
 | ipa.example.com | 192.168.122.8 | CentOS7| 10/3/2 |
-| docs.example.com | 192.168.122.142 | Ubuntu-16.04 | 32/2/1 |
+| docs.example.com | 192.168.122.188 | Ubuntu-16.04 | 32/2/1 |
 | omdsrv.example.com | 192.168.122.137 | openSUSE-42.2 | 32/2/2 |
 | postman.example.com | 192.168.122.148 | Ubuntu-16.04 | 32/1/1 |
 | spaceman.example.com | 192.168.122.85 | Ubuntu-16.04 | 100/1/1 |
