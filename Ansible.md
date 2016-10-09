@@ -35,3 +35,9 @@ sudo ansible-playbook apt.yml -u tester -c paramiko
 ```
 sudo ansible-playbook apt.yml --user tester
 ```
+
+- Just ping
+
+```
+sudo ansible allhosts -m ping -u tester -c paramiko
+```
