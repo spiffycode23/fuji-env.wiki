@@ -11,7 +11,9 @@ postman.example.com
 ```
 
 - performed [ssh operations](https://github.com/spiffycode23/fuji-env/wiki/ssh-operations) for each host
-   
+
+- Edited sudoers via # visudo and setting tester = root line   
+
 - created a basic playbook to install a package using apt on ubuntu hosts
 
 ```
