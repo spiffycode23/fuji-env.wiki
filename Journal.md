@@ -1,6 +1,9 @@
 
 
 
+## Saturday, November 19, 2016
+- ipa server crashed after power outage. I hid the qcow2 deleted from virt-manager and readded. The error was about permissions with a socket.
+- Tried to add checkmk client to spaceman but having issues. Need to document that stuff or move on to another monitor solution.
 
 ## Saturday, October 8, 2016
 
