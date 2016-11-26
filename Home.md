@@ -1,5 +1,6 @@
 Welcome to the fuji-env wiki!
 
+Be sure to see the TODO list of things to be added.
 
 # Fuji Server Lab Environment
 - Changes from fuji3
