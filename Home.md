@@ -21,3 +21,4 @@ Be sure to see the TODO list of things to be added.
 | omdsrv.example.com | 192.168.122.137 | Ubuntu-16.04 | 32/1/1 |
 | postman.example.com | 192.168.122.148 | Ubuntu-16.04 | 32/1/1 |
 | spaceman.example.com | 192.168.122.85 | Ubuntu-16.04 | 100/1/1 |
+| spacewalk.example.com | 192.168.122.10 | CentOS-7.2 | 20/2/1 |
