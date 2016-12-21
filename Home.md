@@ -8,17 +8,21 @@ Be sure to see the TODO list of things to be added.
    - installed 1 TB HDD LVM
 
 ## Host Machines
-- mormont.example.com  
-- charon.example.com 192.168.122.8
-- docs.example.com 192.168.122.142 (webserver clone of this documentation)
 
 
 | host               | ip                 |    os              | hdd/ram/cores      |
 |--------------------|--------------------|--------------------|--------------------|
 | mormont.example.com | 192.168.122.225 | Ubuntu-16.04 | 32/2/1 |
 | ipa.example.com | 192.168.122.8 | CentOS7| 10/3/2 |
+| spaceman.example.com | 192.168.122.85 | Ubuntu-16.04 | 100/1/1 |
+| puppetmaster01.example.com| 192.168.122.247 |CentOS-7.2 | 32/2/2 |
+
+
+
+Archived Hosts
+| host               | ip                 |    os              | hdd/ram/cores      |
+|--------------------|--------------------|--------------------|-
 | docs.example.com | 192.168.122.188 | Ubuntu-16.04 | 32/2/1 |
 | omdsrv.example.com | 192.168.122.137 | Ubuntu-16.04 | 32/1/1 |
 | postman.example.com | 192.168.122.148 | Ubuntu-16.04 | 32/1/1 |
-| spaceman.example.com | 192.168.122.85 | Ubuntu-16.04 | 100/1/1 |
 | spacewalk.example.com | 192.168.122.10 | CentOS-7.2 | 20/2/1 |
