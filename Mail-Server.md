@@ -6,6 +6,17 @@ I followed the instructions at this site on mormont and had a working server tha
 
 [http://www.sbprojects.com/projects/raspberrypi/exim4.php]
 
+pwd ($)n1 pattern
+send test email as:
+mail -s "This is the subject line" cchomelab@gmail.com
+<some text>
+.
+<return>
+
+#### CRON EMAILS:
+
+MAILTO=cchomelab@gmail.com
+
 ### CentOS 7
 
 This appears to be a bit more complicated.
