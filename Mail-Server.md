@@ -8,10 +8,11 @@ I followed the instructions at this site on mormont and had a working server tha
 
 pwd ($)n1 pattern
 send test email as:
-mail -s "This is the subject line" cchomelab@gmail.com
-<some text>
-.
-<return>
+
+1) mail -s "This is the subject line" cchomelab@gmail.com
+2) <some text>
+3) .
+4) <return>
 
 #### CRON EMAILS:
 
