@@ -9,10 +9,12 @@ I followed the instructions at this site on mormont and had a working server tha
 pwd ($)n1 pattern
 send test email as:
 
+```
 1) mail -s "This is the subject line" cchomelab@gmail.com
 2) <some text>
 3) .
 4) <return>
+```
 
 #### CRON EMAILS:
 
