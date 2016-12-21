@@ -21,7 +21,7 @@ Be sure to see the TODO list of things to be added.
 
 Archived Hosts
 | host               | ip                 |    os              | hdd/ram/cores      |
-|--------------------|--------------------|--------------------|-
+|--------------------|--------------------|--------------------|--------------------|
 | docs.example.com | 192.168.122.188 | Ubuntu-16.04 | 32/2/1 |
 | omdsrv.example.com | 192.168.122.137 | Ubuntu-16.04 | 32/1/1 |
 | postman.example.com | 192.168.122.148 | Ubuntu-16.04 | 32/1/1 |
