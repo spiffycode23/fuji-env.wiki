@@ -23,6 +23,10 @@
 4. NFS
    
    a. Install nfs-client
+   
+      - redhat: nfs-utils
+
+      - ubuntu: nfs-client
 
    b. create mount point
 
