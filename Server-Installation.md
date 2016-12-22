@@ -3,6 +3,12 @@
 1. Build VM
 
    a. add tester account
+  
+   b. additional software:
+      
+      - centos: yum install -y vim bind-utils net-tools git
+
+      - ubuntu: apt-get install -y aptitude git vim
 
 2. Network Config
    
