@@ -4,7 +4,7 @@
 
 I followed the instructions at this site on mormont and had a working server that sent email to cchomelab@gmail.com
 
-[http://www.sbprojects.com/projects/raspberrypi/exim4.php]
+<http://www.sbprojects.com/projects/raspberrypi/exim4.php>
 
 pwd ($)n1 pattern
 send test email as:
