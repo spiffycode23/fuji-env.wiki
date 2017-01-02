@@ -13,9 +13,10 @@ Be sure to see the TODO list of things to be added.
 | host               | ip                 |    os              | hdd/ram/cores      |
 |--------------------|--------------------|--------------------|--------------------|
 | ns1.example.com | 192.168.0.38 | Ubuntu-16.04 | 32/2/1 |
-| puppet.example.com | 192.168.0.31 | CentOS-7.2 | 32/3/1 |
+| puppet.example.com | 192.168.0.31 | CentOS-7.2 | 32/4/1 |
 | puppet-client1.example.com | 192.168.0.32 | CentOS-7.2  | 32/1/1 |
 | puppet-client2.example.com| 192.168.0.33 |CentOS-7.2 | 32/1/1 |
+| mormont.example.com| 192.168.0.34 |CentOS-7.2 | 32/1/1 |
 
 
 
