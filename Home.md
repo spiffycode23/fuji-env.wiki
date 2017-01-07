@@ -17,6 +17,7 @@ Be sure to see the TODO list of things to be added.
 | puppet-client1.example.com | 192.168.0.32 | CentOS-7.2  | 32/1/1 |
 | puppet-client2.example.com| 192.168.0.33 |CentOS-7.2 | 32/1/1 |
 | mormont.example.com| 192.168.0.34 |CentOS-7.2 | 32/1/1 |
+| web1.example.com| 192.168.0.35 |CentOS-7.2 | 32/1/1 |
 
 
 
